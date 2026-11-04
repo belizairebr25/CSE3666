@@ -10,6 +10,7 @@ module RISCVCore(
     wire        instruction_valid;
     wire [31:0] MemReadData;
     wire [31:0] ALUResult;
+	wire [31:0] ReadData1;
     wire [31:0] ReadData2;
     wire        MemRead;
     wire        MemWrite;
@@ -51,6 +52,7 @@ module RISCVCore(
 	assign PC4 = PC_STEP;
 
     RegisterE u_pc(
+		//r
         .dout(PC),
         .din(NextPC),
         .en(1'b1),
@@ -67,6 +69,20 @@ module RISCVCore(
 
     // TODO:
     // Continue to instantiate other modules
+	//control
+	Control u_control(
+		//control module
+		//inputs
+		.opcode(opcode[6:0]),
+		//outputs
+		.ALUOp(ALUOp[1:0]),
+		.ALUSrc(ALUSrc),
+		.Branch(Branch),
+		.MemRead(MemRead),
+		.MemWrite(MemWrite),
+		.MemtoReg(MemtoReg),
+		.RegWrite(RegWrite)
+	);
 	//pc stuff
 	Adder u_adderpc1(
 		//normal step adder
@@ -80,6 +96,16 @@ module RISCVCore(
 		.in2(imm),
 		.out(u_adderpc2_out)
 	);
+
+	And2_u_and2(
+		//and branch and zero to generate pc mux input
+		//inputs
+		.a(Branch),
+		.b(Zero),
+		//output
+		.z(PCSrc)
+	);
+
 	Mux2 u_mux2_1(
 		//select to add imm to pc or step pc
 		.a(u_adderpc1_out),
@@ -87,13 +113,77 @@ module RISCVCore(
 		.s(PCSrc),
 		.z(NextPC)
 	);
-	Not u_not();
-	And2 u_and2();
-	Or2 u_or2();
-	Xor2 u_xor2();
-	Nand2 u_nand2();
-	Nor2 u_nor2();
-	Mux2 u_mux2();
-	Mux3();
+
+	RegisterFile u_reg_file(
+		//registers
+		//inputs
+		.rs1(instruction[19:15]),
+		.rs2(instruction[24-20]),
+		.rd(instruction[11:7]),//unverified
+		.wrtdata(WriteData[31:0]),
+		.regw(RegWrite),
+		.clock(clock),
+		.reset_n(reset_n),
+		//outputs
+		.dout1(ReadData1[31:0]),
+		.dout2(ReadData2[31:0])
+	);
+
+	ImmGen u_imm_gen(
+		//generate immediate from full instruction
+		.instruction(instruction[31:0]),
+		.imm(imm[31:0])
+	);
+	
+	ALUControl u_alu_control(
+		//from instruction see what alu op to do if any
+		//input
+		.ALUOp(ALUOp[1:0]),
+		.instr30(instruction[30]),
+		.funct3(funct3[2:0]),
+		//output
+		.operation(ALUOperation[3:0])
+	);
+	Mux2 u_alu_input_mux(
+		//choose immgen output or read data 2 based on ALU Src
+		//inputs
+		.a(ReadData2[31:0]),
+		.b(imm[31:0]),
+		.s(ALUSrc[31:0]),
+		//outputs
+		.z(ALUInput2[31:0])
+	);
+	ALU u_alu(
+		//ALU
+		//inputs
+		.in1(ReadData1[31:0]),
+		.in2(ALUInput2[31:0]),
+		.operation(ALUOperation[3:0]),
+		//outputs
+		.zero(Zero),
+		.result(ALUResult[31:0])
+	);
+	
+	Ram u_data_memory(
+		//data memory
+		//inputs
+		.clk(clock),
+		.memr(MemRead),
+		.memw(MemWrite),
+		.addr(ALUResult[31:0]),
+		.din(ReadData2[31:0]),
+		//output
+		.dout(MemReadData)
+	);
+	Mux2 u_wb_mux(
+		//choose wether to wb alu result or memreaddata
+		//inputs
+		.a(ALUResult[31:0]),
+		.b(MemReadData[31:0]),
+		.s(MemtoReg),
+		//outputs
+		.z(WriteData[31:0])
+				
+	);
 	  
 endmodule
