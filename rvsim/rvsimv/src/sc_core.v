@@ -3,14 +3,13 @@ module RISCVCore(
     input  reset_n,
     output done
 );
-    localparam PC_BASE_ADDR = 32'h00400000;
-	localparam PC_STEP = 32'h00000004;
+    localparam [31:0] PC_BASE_ADDR = 32'h00400000;
+	localparam [31:0] PC_STEP = 32'h00000004;
     wire [31:0] PC;
     wire [31:0] instruction;
     wire        instruction_valid;
     wire [31:0] MemReadData;
     wire [31:0] ALUResult;
-	wire [31:0] ReadData1;
     wire [31:0] ReadData2;
     wire        MemRead;
     wire        MemWrite;
@@ -49,7 +48,6 @@ module RISCVCore(
     assign rs2 = instruction[24:20];
     assign instr30 = instruction[30];
     assign done = !instruction_valid;
-	assign PC4 = PC_STEP;
 
     RegisterE u_pc(
 		//r
@@ -87,17 +85,17 @@ module RISCVCore(
 	Adder u_adderpc1(
 		//normal step adder
 		.in1(PC),
-		.in2(PC4);
-		.out(u_adderpc1_out)
+		.in2(PC_STEP),
+		.result(PC4)
 	);
 	Adder u_adderpc2(
 		//add pc offset to pc
 		.in1(PC),
 		.in2(imm),
-		.out(u_adderpc2_out)
+		.result(BranchTarget)
 	);
 
-	And2_u_and2(
+	And2 u_and2(
 		//and branch and zero to generate pc mux input
 		//inputs
 		.a(Branch),
@@ -108,17 +106,17 @@ module RISCVCore(
 
 	Mux2 u_mux2_1(
 		//select to add imm to pc or step pc
-		.a(u_adderpc1_out),
-		.b(u_adderpc2_out),
-		.s(PCSrc),
+		.a(PC4),
+		.b(BranchTarget),
+		.sel(PCSrc),
 		.z(NextPC)
 	);
 
-	RegisterFile u_reg_file(
+	RegisterFile u_rf(
 		//registers
 		//inputs
 		.rs1(instruction[19:15]),
-		.rs2(instruction[24-20]),
+		.rs2(instruction[24:20]),
 		.rd(instruction[11:7]),//unverified
 		.wrtdata(WriteData[31:0]),
 		.regw(RegWrite),
@@ -149,7 +147,7 @@ module RISCVCore(
 		//inputs
 		.a(ReadData2[31:0]),
 		.b(imm[31:0]),
-		.s(ALUSrc[31:0]),
+		.sel(ALUSrc),
 		//outputs
 		.z(ALUInput2[31:0])
 	);
@@ -164,7 +162,7 @@ module RISCVCore(
 		.result(ALUResult[31:0])
 	);
 	
-	Ram u_data_memory(
+	Ram u_dmem(
 		//data memory
 		//inputs
 		.clk(clock),
@@ -180,7 +178,7 @@ module RISCVCore(
 		//inputs
 		.a(ALUResult[31:0]),
 		.b(MemReadData[31:0]),
-		.s(MemtoReg),
+		.sel(MemtoReg),
 		//outputs
 		.z(WriteData[31:0])
 				
