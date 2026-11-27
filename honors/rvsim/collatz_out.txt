@@ -1,0 +1,3035 @@
+==========Cycle 0
+PC=0x00400000 instruction=0x00700413
+rs1=0 rs2=7 rd=8 imm=0x00000007
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400007 PC4=0x00400004 NextPC=0x00400004
+==========Cycle 1
+PC=0x00400004 instruction=0x00000a33
+rs1=0 rs2=0 rd=20 imm=0x00000000
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400004 PC4=0x00400008 NextPC=0x00400008
+==========Cycle 2
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 3
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 4
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 5
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 6
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 7
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 8
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 9
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 10
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 11
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 12
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 13
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 14
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 15
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 16
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 17
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 18
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 19
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 20
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 21
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 22
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 23
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 24
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 25
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 26
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 27
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 28
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 29
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 30
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 31
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 32
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 33
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 34
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 35
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 36
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 37
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 38
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 39
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 40
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 41
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 42
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 43
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 44
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 45
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 46
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 47
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 48
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 49
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 50
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 51
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 52
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 53
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 54
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 55
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 56
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 57
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 58
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 59
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 60
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 61
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 62
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 63
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 64
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 65
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 66
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 67
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 68
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 69
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 70
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 71
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 72
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 73
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 74
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 75
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 76
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 77
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 78
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 79
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 80
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 81
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 82
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 83
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 84
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 85
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 86
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 87
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 88
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 89
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 90
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 91
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 92
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 93
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 94
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 95
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 96
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 97
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 98
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 99
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 100
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 101
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 102
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 103
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 104
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 105
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 106
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 107
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 108
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 109
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 110
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 111
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 112
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 113
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 114
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 115
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 116
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 117
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 118
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 119
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 120
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 121
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 122
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 123
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 124
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 125
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 126
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 127
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 128
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 129
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 130
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 131
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 132
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 133
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 134
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 135
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 136
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 137
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 138
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 139
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 140
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 141
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 142
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 143
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 144
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 145
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 146
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 147
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 148
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 149
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 150
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 151
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 152
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 153
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 154
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 155
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 156
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 157
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 158
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 159
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 160
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 161
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 162
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 163
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 164
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 165
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 166
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 167
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 168
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 169
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 170
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 171
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 172
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 173
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 174
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 175
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 176
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 177
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 178
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 179
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 180
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 181
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 182
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 183
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 184
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 185
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 186
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 187
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 188
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 189
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 190
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 191
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 192
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 193
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 194
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 195
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 196
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 197
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 198
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 199
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 200
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 201
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 202
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 203
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 204
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 205
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 206
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 207
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 208
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 209
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 210
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 211
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 212
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 213
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 214
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 215
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 216
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 217
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 218
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 219
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 220
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 221
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 222
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 223
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 224
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 225
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 226
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 227
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 228
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 229
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 230
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 231
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 232
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 233
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 234
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 235
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 236
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 237
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 238
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 239
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 240
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 241
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 242
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 243
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 244
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 245
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 246
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 247
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 248
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 249
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 250
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 251
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 252
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 253
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 254
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 255
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 256
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 257
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 258
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 259
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 260
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 261
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 262
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 263
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 264
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 265
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 266
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 267
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 268
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 269
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 270
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 271
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 272
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 273
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 274
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 275
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 276
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 277
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 278
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 279
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 280
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 281
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 282
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 283
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 284
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 285
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 286
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 287
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 288
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 289
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 290
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 291
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 292
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 293
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 294
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 295
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 296
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 297
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 298
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 299
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 300
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 301
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 302
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 303
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 304
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 305
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 306
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 307
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 308
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 309
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 310
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 311
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 312
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 313
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 314
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 315
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 316
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 317
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 318
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 319
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 320
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 321
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 322
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 323
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 324
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 325
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 326
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 327
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 328
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 329
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 330
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 331
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 332
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 333
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 334
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 335
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 336
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 337
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 338
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 339
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 340
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 341
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 342
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 343
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 344
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 345
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 346
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 347
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 348
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 349
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 350
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 351
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 352
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 353
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 354
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 355
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 356
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 357
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 358
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 359
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 360
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 361
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 362
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 363
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 364
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 365
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 366
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 367
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 368
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 369
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 370
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 371
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 372
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 373
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 374
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 375
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 376
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 377
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 378
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 379
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 380
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 381
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 382
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 383
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 384
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 385
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 386
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 387
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 388
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 389
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 390
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 391
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 392
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 393
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 394
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 395
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 396
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 397
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 398
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 399
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 400
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 401
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 402
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 403
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 404
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 405
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 406
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 407
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 408
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 409
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 410
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 411
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 412
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 413
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 414
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 415
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 416
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 417
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 418
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 419
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 420
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 421
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 422
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 423
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 424
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 425
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 426
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 427
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 428
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 429
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 430
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 431
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 432
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 433
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 434
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 435
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 436
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 437
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 438
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 439
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 440
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 441
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 442
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 443
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 444
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 445
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 446
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 447
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 448
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 449
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 450
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 451
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 452
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 453
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 454
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 455
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 456
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 457
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 458
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 459
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 460
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 461
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 462
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 463
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 464
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 465
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 466
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 467
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 468
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 469
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 470
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 471
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 472
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 473
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 474
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 475
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 476
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 477
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 478
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 479
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 480
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 481
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 482
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 483
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 484
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 485
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 486
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 487
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 488
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 489
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 490
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 491
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 492
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Cycle 493
+PC=0x0040000c instruction=0x02540e63
+rs1=8 rs2=5 rd=28 imm=0x0000003c
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000006 Zero=0 BranchTarget=0x00400048 PC4=0x00400010 NextPC=0x00400010
+==========Cycle 494
+PC=0x00400010 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400011 PC4=0x00400014 NextPC=0x00400014
+==========Cycle 495
+PC=0x00400014 instruction=0x005474b3
+rs1=8 rs2=5 rd=9 imm=0x00000005
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=1 MemtoReg=0 ALUOp=10
+ALUOperation=0 ReadData1=0x00000007 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400019 PC4=0x00400018 NextPC=0x00400018
+==========Cycle 496
+PC=0x00400018 instruction=0x00548863
+rs1=9 rs2=5 rd=16 imm=0x00000010
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000001 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400028 PC4=0x0040001c NextPC=0x00400028
+==========Cycle 497
+PC=0x00400028 instruction=0x008000ef
+rs1=0 rs2=8 rd=1 imm=0x00000008
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=0
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000007 ALUInput2=0x00000007
+ALUResult=0x00000007 Zero=0 BranchTarget=0x00400030 PC4=0x0040002c NextPC=0x0040002c
+==========Cycle 498
+PC=0x0040002c instruction=0xfc000ee3
+rs1=0 rs2=0 rd=29 imm=0xffffffdc
+Branch=1 MemRead=0 MemWrite=0 ALUSrc=0 RegWrite=0 MemtoReg=0 ALUOp=1
+ALUOperation=110 ReadData1=0x00000000 ReadData2=0x00000000 ALUInput2=0x00000000
+ALUResult=0x00000000 Zero=1 BranchTarget=0x00400008 PC4=0x00400030 NextPC=0x00400008
+==========Cycle 499
+PC=0x00400008 instruction=0x00100293
+rs1=0 rs2=1 rd=5 imm=0x00000001
+Branch=0 MemRead=0 MemWrite=0 ALUSrc=1 RegWrite=1 MemtoReg=0 ALUOp=11
+ALUOperation=10 ReadData1=0x00000000 ReadData2=0x00000001 ALUInput2=0x00000001
+ALUResult=0x00000001 Zero=0 BranchTarget=0x00400009 PC4=0x0040000c NextPC=0x0040000c
+==========Report
+x0=0x00000000
+x1=0x00000001
+x2=0x10010ff0
+x3=0x10010000
+x4=0xffffff10
+x5=0x00000001
+x6=0x00000006
+x7=0x00000007
+x8=0x00000007
+x9=0x00000001
+x10=0x0000000a
+x11=0x0000000b
+x12=0x00000000
+x13=0x00000000
+x14=0x00000000
+x15=0x00000000
+x16=0x00000000
+x17=0x00000000
+x18=0x00000000
+x19=0x00000000
+x20=0x00000000
+x21=0x00000000
+x22=0x00000000
+x23=0x00000000
+x24=0x00000000
+x25=0x00000000
+x26=0x00000000
+x27=0x00000000
+x28=0x00000000
+x29=0x00000000
+x30=0x00000000
+x31=0x00000000
+==========Data memory modified words
+(none)

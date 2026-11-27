@@ -44,6 +44,16 @@ module Control(
                 ALUSrc   = 1'b1;
                 RegWrite = 1'b1;
             end
+			//jal
+			7'b1101111: begin
+				Regwrite = 1'b1;
+			end
+			//jalr
+			7'b1100111: begin
+				Regwrite = 1'b1;
+			end
+			//bne
+			
             default: begin
             end
         endcase
