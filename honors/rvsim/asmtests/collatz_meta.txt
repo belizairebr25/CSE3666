@@ -3,19 +3,20 @@ Address     Code        Basic                        Line Source
 0x00400000  0x00700413  addi x8,x0,7                 6    	addi s0, x0, 7 #starting number
 0x00400004  0x00000a33  add x20,x0,x0                7    	add s4, x0, x0 #init counter	
 0x00400008  0x00100293  addi x5,x0,1                 10   	addi t0, x0, 1 
-0x0040000c  0x02540e63  beq x8,x5,0x0000003c         11   	beq s0, t0, EXIT
+0x0040000c  0x04540063  beq x8,x5,0x00000040         11   	beq s0, t0, EXIT
 0x00400010  0x00100293  addi x5,x0,1                 14   	addi t0, x0, 1
 0x00400014  0x005474b3  and x9,x8,x5                 15   	and s1, s0, t0 #and with mask
-0x00400018  0x00548863  beq x9,x5,0x00000010         16   	beq s1, t0, L2 #jump to function for odd
-0x0040001c  0x00145413  srli x8,x8,1                 18   	srli s0, s0, 1 #divide by 2
-0x00400020  0x001a0a13  addi x20,x20,1               19   	addi s4, s4, 1 #increment counter
-0x00400024  0xfe0002e3  beq x0,x0,0xffffffe4         20   	beq x0, x0, L1 #restart loop
-0x00400028  0x008000ef  jal x1,0x00000008            23   	jal ra, ODD #function call
-0x0040002c  0xfc000ee3  beq x0,x0,0xffffffdc         24   	beq x0, x0, L1 #restart loop
-0x00400030  0x00141913  slli x18,x8,1                26   	slli s2, s0, 1 #multiply by 2
-0x00400034  0x00890933  add x18,x18,x8               27   	add s2, s2, s0 #make that three
-0x00400038  0x00190913  addi x18,x18,1               28   	addi s2, s2, 1 #add one
-0x0040003c  0x00090433  add x8,x18,x0                29   	add s0, s2, x0 #update value
-0x00400040  0x001a0a13  addi x20,x20,1               30   	addi s4, s4, 1 #increment counter
-0x00400044  0x00008067  jalr x0,x1,0                 31   	jalr x0, ra, 0 #return
-0x00400048  0x00000063  beq x0,x0,0x00000000         44   	beq x0, x0 EXIT
+0x00400018  0x00548a63  beq x9,x5,0x00000014         16   	beq s1, t0, L2 #jump to function for odd
+0x0040001c  0x00549263  bne x9,x5,0x00000004         17   	bne s1, t0, EVEN #test bne xd
+0x00400020  0x00145413  srli x8,x8,1                 20   	srli s0, s0, 1 #divide by 2
+0x00400024  0x001a0a13  addi x20,x20,1               21   	addi s4, s4, 1 #increment counter
+0x00400028  0xfe0000e3  beq x0,x0,0xffffffe0         22   	beq x0, x0, L1 #restart loop
+0x0040002c  0x008000ef  jal x1,0x00000008            25   	jal ra, ODD #function call
+0x00400030  0xfc000ce3  beq x0,x0,0xffffffd8         26   	beq x0, x0, L1 #restart loop
+0x00400034  0x00141913  slli x18,x8,1                28   	slli s2, s0, 1 #multiply by 2
+0x00400038  0x00890933  add x18,x18,x8               29   	add s2, s2, s0 #make that three
+0x0040003c  0x00190913  addi x18,x18,1               30   	addi s2, s2, 1 #add one
+0x00400040  0x00090433  add x8,x18,x0                31   	add s0, s2, x0 #update value
+0x00400044  0x001a0a13  addi x20,x20,1               32   	addi s4, s4, 1 #increment counter
+0x00400048  0x00008067  jalr x0,x1,0                 33   	jalr x0, ra, 0 #return
+0x0040004c  0x00000063  beq x0,x0,0x00000000         46   	beq x0, x0 EXIT

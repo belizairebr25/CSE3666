@@ -44,6 +44,7 @@ module RISCVCore(
 	wire bti;
 	wire [31:0] WriteData_n; 
 	wire bti_w;
+	wire [31:0] bti_out;	
 
     assign opcode = instruction[6:0];
     assign rd = instruction[11:7];
@@ -133,7 +134,7 @@ module RISCVCore(
 	Mux2 wd_mux(
 		.a(WriteData_n[31:0]),
 		.b(PC4),
-		.sel(bti),
+		.sel(link),
 		.z(WriteData[31:0])
 	);
 

@@ -25,19 +25,19 @@ module And2(
 endmodule
 
 module And6(
-	input [5:0] a,
+	input [4:0] a,
 	output y
 	);
-	wire [5:0] chain;
+	wire [4:0] chain;
 
 	genvar i;
 	generate
-		for (i = 1; i < 6; i = i + 1) begin : gen_and
+		for (i = 1; i < 5; i = i + 1) begin : gen_and
 			assign chain[i] = chain[i-1] & a[i];
 		end
 	endgenerate	
 
-	assign y = chain[5];
+	assign y = chain[4];
 endmodule
 
 module Or2(

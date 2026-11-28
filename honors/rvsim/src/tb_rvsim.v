@@ -53,6 +53,12 @@ module tb_rvsim;
                     $display("Branch=%0d MemRead=%0d MemWrite=%0d ALUSrc=%0d RegWrite=%0d MemtoReg=%0d ALUOp=%0b", dut.Branch, dut.MemRead, dut.MemWrite, dut.ALUSrc, dut.RegWrite, dut.MemtoReg, dut.ALUOp);
                     $display("ALUOperation=%0b ReadData1=0x%08x ReadData2=0x%08x ALUInput2=0x%08x", dut.ALUOperation, dut.ReadData1, dut.ReadData2, dut.ALUInput2);
                     $display("ALUResult=0x%08x Zero=%0d BranchTarget=0x%08x PC4=0x%08x NextPC=0x%08x", dut.ALUResult, dut.Zero, dut.BranchTarget, dut.PC4, dut.NextPC);
+					//jump debug remove l8r
+					$display("JUMP DEBUG:");
+					$display("opcode=%b", dut.opcode);
+					$display("link=%b bti=%b PCSrc=%b", dut.link, dut.bti, dut.PCSrc);
+					$display("PC=%h PC4=%h BranchTarget=%h", dut.PC, dut.PC4, dut.BranchTarget);
+					$display("NextPC=%h RegWrite=%b", dut.NextPC, dut.RegWrite);
                 end
                 cycle = cycle + 1;
             end

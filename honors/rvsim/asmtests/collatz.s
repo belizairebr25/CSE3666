@@ -14,6 +14,8 @@ L1:
 	addi t0, x0, 1
 	and s1, s0, t0 #and with mask
 	beq s1, t0, L2 #jump to function for odd
+	bne s1, t0, EVEN #test bne xd
+EVEN:
 	#else do even
 	srli s0, s0, 1 #divide by 2
 	addi s4, s4, 1 #increment counter
