@@ -194,9 +194,10 @@ module RISCVCore(
 		.z(WriteData_n[31:0]) //nominal
 				
 	);
-
+//revision for BNE, we need funct3 to differentiate from bne
 	PCSrc u_pcsrc(
 		.zero(Zero),
+		.funct3(funct3[2:0]),
 		.opcode(opcode[6:0]),
 		.branch(Branch),
 		.link(link),
