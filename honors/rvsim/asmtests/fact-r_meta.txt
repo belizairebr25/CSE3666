@@ -1,0 +1,32 @@
+Address     Code        Basic                        Line Source
+
+0x00400000  0x00009463  bne x1,x0,0x00000008         12           bne     ra, x0, sim_main
+0x00400004  0x00a00513  addi x10,x0,10               13           addi    a0, x0, 10      # in RARS
+0x00400008  0x000504b3  add x9,x10,x0                15           add     s1, a0, x0
+0x0040000c  0x010000ef  jal x1,0x00000010            17           jal     ra, fact
+0x00400010  0x0091a023  sw x9,0(x3)                  18           sw      s1, 0(gp)       # save n  at *gp
+0x00400014  0x00a1a223  sw x10,4(x3)                 19           sw      a0, 4(gp)       # save n! at *(gp+4)
+0x00400018  0x06000063  beq x0,x0,0x00000060         26           beq     x0, x0, mainexit
+0x0040001c  0xff810113  addi x2,x2,0xfffffff8        30           addi    sp, sp, -8      # get space from stack for 2 words
+0x00400020  0x00112223  sw x1,4(x2)                  31           sw      ra, 4(sp)       # save return address
+0x00400024  0x00a12023  sw x10,0(x2)                 32           sw      a0, 0(sp)       # save argument
+0x00400028  0x00051663  bne x10,x0,0x0000000c        35           bne     a0, x0, ELSE
+0x0040002c  0x00100513  addi x10,x0,1                38           addi    a0, zero, 1     # Otherwise, a0 = 1
+0x00400030  0x00000a63  beq x0,x0,0x00000014         39           beq     x0, x0, EXIT    # goto exit
+0x00400034  0xfff50513  addi x10,x10,0xffffffff      43           addi    a0, a0, -1      # else decrement n  
+0x00400038  0xfe5ff0ef  jal x1,0xffffffe4            44           jal     ra, fact        # recursive call
+0x0040003c  0x00012583  lw x11,0(x2)                 45           lw      a1, 0(sp)       # restore original n
+0x00400040  0x010000ef  jal x1,0x00000010            46           jal     ra, mul_main    # (n-1)! * n
+0x00400044  0x00412083  lw x1,4(x2)                  49           lw      ra, 4(sp)       # restore return address
+0x00400048  0x00810113  addi x2,x2,8                 50           addi    sp, sp, 8       # pop 2 words from stack
+0x0040004c  0x00008067  jalr x0,x1,0                 51           jalr    x0, ra, 0       # and return
+0x00400050  0x00050633  add x12,x10,x0               55           add     a2, a0, x0
+0x00400054  0x00000533  add x10,x0,x0                58           add     a0, x0, x0
+0x00400058  0x00058e63  beq x11,x0,0x0000001c        61           beq     a1, x0, mul_exit
+0x0040005c  0x0015f293  andi x5,x11,1                62           andi    t0, a1, 1
+0x00400060  0x00028463  beq x5,x0,0x00000008         63           beq     t0, x0, mul_skip
+0x00400064  0x00c50533  add x10,x10,x12              64           add     a0, a0, a2
+0x00400068  0x00161613  slli x12,x12,1               66           slli    a2, a2, 1
+0x0040006c  0x0015d593  srli x11,x11,1               67           srli    a1, a1, 1
+0x00400070  0xfe0004e3  beq x0,x0,0xffffffe8         68           beq     x0, x0, mul_loop
+0x00400074  0x00008067  jalr x0,x1,0                 71           jalr    x0, ra, 0

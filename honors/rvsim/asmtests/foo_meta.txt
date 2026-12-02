@@ -1,0 +1,6 @@
+Address     Code        Basic                        Line Source
+0x00400000  0x00000433  add x8,x0,x0                 6    	add s0, x0, x0 
+0x00400004  0x04300493  addi x9,x0,0x00000043        7    	addi s1, x0 67 
+0x00400008  0x00140413  addi x8,x8,1                 9    	addi s0, s0, 1 
+0x0040000c  0xfe941ee3  bne x8,x9,0xfffffffc         10   	bne s0, s1, main 
+0x00400010  0x00000063  beq x0,x0,0x00000000         24   	beq x0, x0, exit 

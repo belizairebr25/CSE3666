@@ -1,0 +1,5 @@
+COMPILE:
+	iverilog -g2012 -Wall -s tb_rvsim -o simv src/*.v
+SIM:
+	vvp simv +IMEM=input/../asmtests/<filename>.txt +PSTART=0 +PEND=200 > fact-r_sim.asm
+
